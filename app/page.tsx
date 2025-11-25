@@ -193,7 +193,7 @@ export default function Home() {
       </nav>
 
       {/* HERO SECTION */}
-      <section className="px-6 py-20 text-center bg-gradient-to-b from-white via-blue-50/50 to-purple-50 relative overflow-hidden">
+      <section className="px-4 sm:px-6 py-12 sm:py-20 text-center bg-gradient-to-b from-white via-blue-50/50 to-purple-50 relative overflow-hidden">
         <div className="absolute top-20 left-10 w-72 h-72 bg-blue-300 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-pulse"></div>
         <div className="absolute bottom-0 right-10 w-72 h-72 bg-purple-300 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-pulse" style={{animationDelay: '0.5s'}}></div>
         
@@ -202,34 +202,34 @@ export default function Home() {
             <span className="text-sm font-black text-blue-700">🚀 Transform Your Brand Today</span>
           </div>
 
-          <h1 className="text-7xl md:text-8xl font-black max-w-5xl mx-auto leading-tight bg-gradient-to-r from-blue-600 via-purple-600 to-pink-600 bg-clip-text text-transparent mb-8 animate-fade-in-down neon-text">
+          <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black max-w-5xl mx-auto leading-tight bg-gradient-to-r from-blue-600 via-purple-600 to-pink-600 bg-clip-text text-transparent mb-8 animate-fade-in-down neon-text">
             No Business Without a Brand. <br />
-            <span className="text-6xl md:text-7xl">No Brand Without Trust</span>
+            <span className="text-2xl sm:text-3xl md:text-4xl lg:text-6xl">No Brand Without Trust</span>
           </h1>
 
           <div className="animate-fade-in-up flex justify-center gap-4 mb-8">
-            <div className="flex items-center gap-2 text-xl font-bold text-gray-700 bg-yellow-100 px-6 py-3 rounded-full shadow-lg">
-              <span className="text-3xl">⭐⭐⭐⭐⭐</span>
+            <div className="flex items-center gap-2 text-base sm:text-lg font-bold text-gray-700 bg-yellow-100 px-4 sm:px-6 py-2 sm:py-3 rounded-full shadow-lg">
+              <span className="text-2xl sm:text-3xl">⭐⭐⭐⭐⭐</span>
               <span className="text-yellow-800">4.9/5 Rating</span>
             </div>
           </div>
 
-          <p className="mt-8 text-3xl text-gray-900 max-w-3xl mx-auto font-black animate-fade-in-up">
+          <p className="mt-8 text-lg sm:text-xl md:text-2xl text-gray-900 max-w-3xl mx-auto font-black animate-fade-in-up">
             Saubh converts social proof into <span className="text-transparent bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text font-black">organic leads</span>.
           </p>
 
-          <div className="animate-fade-in-up mt-20 mx-auto max-w-2xl">
-            <div className="rounded-3xl shadow-2xl overflow-hidden transform hover:scale-110 transition-all duration-500 border-4 border-blue-300 glow-effect bounce-animation">
+          <div className="animate-fade-in-up mt-12 sm:mt-20 mx-auto max-w-2xl">
+            <div className="rounded-3xl shadow-2xl overflow-hidden transform hover:scale-105 transition-all duration-500 border-4 border-blue-300 glow-effect bounce-animation">
               <img
                 src="/hero.jpg"
                 alt="Customer Reviews - Five Star Rating and Positive Feedback"
-                className="w-full h-80 object-cover"
+                className="w-full h-48 sm:h-64 md:h-80 object-cover"
               />
             </div>
           </div>
 
-          <div className="animate-fade-in-up mt-14 max-w-3xl mx-auto">
-            <p className="text-xl text-gray-800 leading-relaxed font-semibold">
+          <div className="animate-fade-in-up mt-10 sm:mt-14 max-w-3xl mx-auto px-2">
+            <p className="text-base sm:text-lg md:text-xl text-gray-800 leading-relaxed font-semibold">
               Your brand is more than a logo — in this digital economy, consumers trust their peers 
               <span className="block text-3xl font-black text-transparent bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text my-3">93% more</span> 
               than traditional advertising. Saubh helps businesses transform authentic 
@@ -244,28 +244,28 @@ export default function Home() {
       </section>
 
       {/* SHIFT IS HAPPENING SECTION */}
-      <section className="px-6 py-20 max-w-5xl mx-auto">
-        <div className="bg-gradient-to-br from-white via-blue-50/40 to-purple-50/40 rounded-4xl p-16 md:p-24 shadow-2xl border-l-8 border-gradient-to-b from-blue-600 to-purple-600 backdrop-blur-sm transform hover:shadow-3xl transition-shadow duration-500 card-hover">
+      <section className="px-4 sm:px-6 py-12 sm:py-20 max-w-5xl mx-auto">
+        <div className="bg-gradient-to-br from-white via-blue-50/40 to-purple-50/40 rounded-4xl p-8 md:p-16 shadow-2xl border-l-8 border-gradient-to-b from-blue-600 to-purple-600 backdrop-blur-sm transform hover:shadow-3xl transition-shadow duration-500 card-hover">
           <div className="inline-block px-6 py-3 bg-gradient-to-r from-blue-600 to-purple-600 text-white rounded-full font-bold mb-8 text-lg shadow-lg transform hover:scale-110 transition-transform duration-300">💡 Industry Insight</div>
           
-          <h2 className="text-6xl md:text-7xl font-black mb-4 bg-gradient-to-r from-blue-900 to-purple-900 bg-clip-text text-transparent">Stop Paying for Ads People Ignore</h2>
-          <h3 className="text-5xl font-black text-transparent bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text mb-16">The Shift Is Happening</h3>
+          <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-black mb-4 bg-gradient-to-r from-blue-900 to-purple-900 bg-clip-text text-transparent">Stop Paying for Ads People Ignore</h2>
+          <h3 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-black text-transparent bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text mb-12">The Shift Is Happening</h3>
 
-          <p className="text-gray-900 mb-12 leading-relaxed text-2xl font-bold">
+          <p className="text-gray-900 mb-8 leading-relaxed text-base sm:text-lg md:text-xl font-bold">
             Traditional advertising is dying. People use ad blockers. They skip commercials. They don't trust brands who shout at them.
           </p>
 
-          <p className="font-black mb-10 text-gray-900 text-3xl">But they trust:</p>
+          <p className="font-black mb-6 text-gray-900 text-xl">But they trust:</p>
 
-          <ul className="space-y-8 text-gray-900">
+          <ul className="space-y-6 text-gray-900">
             {[
               { emoji: '👤', text: 'The individual who genuinely loves your product' },
               { emoji: '🤝', text: 'The people who solved a problem with your service' },
               { emoji: '⭐', text: 'The local influencer whose taste they respect' }
             ].map((item, idx) => (
-              <li key={idx} className="flex items-start gap-6 text-xl transform hover:translate-x-4 transition-all duration-300 cursor-pointer group bg-white/50 p-4 rounded-xl hover:bg-white hover:shadow-lg">
-                <span className="text-5xl transform group-hover:scale-150 transition-transform duration-300 inline-block">{item.emoji}</span>
-                <span className="font-bold pt-2 text-lg">{item.text}</span>
+              <li key={idx} className="flex items-start gap-4 text-base sm:text-lg transform hover:translate-x-3 transition-all duration-300 cursor-pointer group bg-white/50 p-3 rounded-lg hover:bg-white hover:shadow-lg">
+                <span className="text-4xl sm:text-5xl transform group-hover:scale-125 transition-transform duration-300 inline-block">{item.emoji}</span>
+                <span className="font-bold pt-1 text-sm sm:text-base">{item.text}</span>
               </li>
             ))}
           </ul>
@@ -273,23 +273,23 @@ export default function Home() {
       </section>
 
       {/* WHAT SAUBH GIVES */}
-      <section className="px-6 py-20 bg-gradient-to-b from-slate-50 via-blue-50/30 to-white">
+      <section className="px-4 sm:px-6 py-12 sm:py-20 bg-gradient-to-b from-slate-50 via-blue-50/30 to-white">
         <div className="max-w-6xl mx-auto">
-          <div className="text-center mb-16 animate-fade-in-down">
-            <h2 className="text-5xl md:text-6xl font-black mb-4 leading-tight bg-gradient-to-r from-blue-600 via-purple-600 to-pink-600 bg-clip-text text-transparent">Saubh gives you</h2>
-            <p className="text-gray-600 font-bold text-lg">Everything you need to scale faster</p>
+          <div className="text-center mb-12 sm:mb-16 animate-fade-in-down">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-black mb-4 leading-tight bg-gradient-to-r from-blue-600 via-purple-600 to-pink-600 bg-clip-text text-transparent">Saubh gives you</h2>
+            <p className="text-gray-600 font-bold text-base sm:text-lg">Everything you need to scale faster</p>
           </div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
               { icon: "🚀", title: "Scalability", text: "Content creation without hiring agencies", color: "from-blue-600 to-cyan-600", delay: "0s" },
               { icon: "✨", title: "Authenticity", text: "Real voices without begging for reviews", color: "from-purple-600 to-pink-600", delay: "0.1s" },
               { icon: "📊", title: "Transparency", text: "Measurable results with real analytics", color: "from-green-600 to-emerald-600", delay: "0.2s" },
               { icon: "💰", title: "ROI", text: "Results that actually make sense", color: "from-orange-600 to-red-600", delay: "0.3s" },
             ].map((item, i) => (
-              <div key={i} className={`p-8 bg-gradient-to-br ${item.color} shadow-xl rounded-2xl transform hover:scale-105 transition-all duration-500 hover:shadow-2xl group cursor-pointer card-hover animate-fade-in-up`} style={{ animationDelay: item.delay }}>
-                <div className="text-6xl mb-4 transform group-hover:scale-125 transition-transform duration-500 inline-block">{item.icon}</div>
-                <h3 className="text-white font-black text-xl mb-2">{item.title}</h3>
+              <div key={i} className={`p-6 sm:p-8 bg-gradient-to-br ${item.color} shadow-xl rounded-2xl transform hover:scale-105 transition-all duration-500 hover:shadow-2xl group cursor-pointer card-hover animate-fade-in-up`} style={{ animationDelay: item.delay }}>
+                <div className="text-4xl sm:text-5xl mb-3 sm:mb-4 transform group-hover:scale-110 transition-transform duration-500 inline-block">{item.icon}</div>
+                <h3 className="text-white font-black text-lg sm:text-xl mb-2">{item.title}</h3>
                 <p className="text-white/90 font-semibold text-sm leading-relaxed">{item.text}</p>
               </div>
             ))}

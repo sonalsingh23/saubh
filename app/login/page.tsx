@@ -53,9 +53,9 @@ export default function Login() {
       <div className="w-full max-w-md">
         
         {/* Logo with Gradient Container */}
-        <div className="flex justify-center mb-10 animate-fade-in-down">
-          <div className="p-3 bg-gradient-to-br from-blue-600 via-purple-600 to-pink-600 rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:scale-105">
-            <img src="/Saubh.jpg" alt="Saubh Logo" className="h-12 w-auto rounded-xl" />
+        <div className="flex justify-center mb-8 animate-fade-in-down">
+          <div className="p-2 sm:p-3 bg-gradient-to-br from-blue-600 via-purple-600 to-pink-600 rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:scale-105">
+            <img src="/Saubh.jpg" alt="Saubh Logo" className="h-10 sm:h-12 w-auto rounded-xl" />
           </div>
         </div>
 
@@ -133,11 +133,11 @@ export default function Login() {
 
             {/* Forgot Password & Register Links */}
             <div className="mt-8 space-y-3 text-center">
-              {/* <p className="text-gray-600 text-sm sm:text-base">
+              <p className="text-gray-600 text-sm sm:text-base">
                 <Link href="/forgot-password" className="text-transparent bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text hover:opacity-80 font-semibold transition-opacity">
                   Forgot Password?
                 </Link>
-              </p> */}
+              </p>
               <p className="text-gray-600 text-sm sm:text-base">
                 Don't have an account?{' '}
                 <Link href="/register" className="text-transparent bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text hover:opacity-80 font-semibold transition-opacity">

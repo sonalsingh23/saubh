@@ -10,7 +10,8 @@ const AVATAR_URLS = [
 ];
 
 export default function ProfileIcon() {
-  const [index, setIndex] = useState(() => Math.floor(Math.random() * AVATAR_URLS.length));
+  // Use a deterministic initial index so server-rendered HTML matches client HTML
+  const [index, setIndex] = useState(0);
   const src = AVATAR_URLS[index] ?? '/Saubh.jpg';
 
   useEffect(() => {
